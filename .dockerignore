@@ -1,0 +1,51 @@
+# Dossiers Node.js
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Dossiers de build
+dist
+build
+.next
+
+# Fichiers Git
+.git
+.gitignore
+.gitattributes
+
+# Fichiers de configuration locale
+.env
+.env.local
+.env.*.local
+
+# Documentation
+README.md
+CHANGELOG.md
+*.md
+
+# Tests
+tests
+test
+*.test.js
+*.test.ts
+coverage
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Artefacts de sécurité
+security-artifacts
+*.key
+*.pem
+
+# CI/CD
+.github
+.gitlab-ci.yml

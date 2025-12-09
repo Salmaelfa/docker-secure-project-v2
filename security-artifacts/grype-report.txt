@@ -1,0 +1,13 @@
+NAME         INSTALLED          TYPE  VULNERABILITY     SEVERITY    EPSS           RISK   
+libc6        2.36-9+deb12u13    deb   CVE-2018-20796    Negligible  1.8% (82nd)    < 0.1  
+libc6        2.36-9+deb12u13    deb   CVE-2019-1010023  Negligible  0.7% (71st)    < 0.1  
+libc6        2.36-9+deb12u13    deb   CVE-2010-4756     Negligible  0.5% (65th)    < 0.1  
+libc6        2.36-9+deb12u13    deb   CVE-2019-1010024  Negligible  0.4% (58th)    < 0.1  
+libc6        2.36-9+deb12u13    deb   CVE-2019-9192     Negligible  0.4% (56th)    < 0.1  
+libc6        2.36-9+deb12u13    deb   CVE-2019-1010025  Negligible  0.2% (45th)    < 0.1  
+libc6        2.36-9+deb12u13    deb   CVE-2019-1010022  Negligible  0.1% (35th)    < 0.1  
+gcc-12-base  12.2.0-14+deb12u1  deb   CVE-2022-27943    Negligible  < 0.1% (15th)  < 0.1  
+libgcc-s1    12.2.0-14+deb12u1  deb   CVE-2022-27943    Negligible  < 0.1% (15th)  < 0.1  
+libgomp1     12.2.0-14+deb12u1  deb   CVE-2022-27943    Negligible  < 0.1% (15th)  < 0.1  
+libstdc++6   12.2.0-14+deb12u1  deb   CVE-2022-27943    Negligible  < 0.1% (15th)  < 0.1  
+libssl3      3.0.17-1~deb12u3   deb   CVE-2025-27587    Negligible  < 0.1% (9th)   < 0.1
